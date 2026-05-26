@@ -1,0 +1,9 @@
+[project]
+name = "emotion-detection-system"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fer>=25.10.3",
+]
